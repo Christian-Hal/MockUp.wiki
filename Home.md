@@ -2,8 +2,15 @@
 Welcome to the Wiki, click a tab to view its contents.
 
 ***
-## General Information:
-Our application contains multiple files but three define the main program loop.
-1. `App.cpp` - initializes and stores all major components.
-2. `Renderer.cpp` - handles the rendering of the loaded file.
-3. `UI.cpp` - handles the rendering and implementation of the graphical user interface (GUI).
+
+## Libraries used in the project:
+
+**`GLM (OpenGL Mathematics)`** - A header-only C++ math library used for matrix calculations and transformations, designed to match with OpenGL conventions.
+
+**`GLFW (Graphics Library Framework)`** - Lightweight library used for creating our window, managing the OpenGL context, and handling input.
+
+**`stb_image (stbi)`** - An image loading library used to load and save image files (PNG, JPG, etc.).
+
+**`GLAD`** - An OpenGL function loader that retrieves the correct function pointers for the OpenGL version being used.
+
+**`Dear ImGui`** A light weight GUI library normally used to quickly create developer tools and in-app interfaces.
