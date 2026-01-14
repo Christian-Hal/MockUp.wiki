@@ -3,4 +3,12 @@
 - A color wheel allows for choice of draw color.
 - Can create new files.
 - Can save drawn images to your local system (as a png).
-- A layer system exists but is not yet fully functional
+- A layer system exists but is not yet fully functional.
+***
+## High-Priority Features
+- Fully working layer system.
+- Brush sizes
+- Canvas panning + zoom tools
+- Image loading
+- Animation framework (creating + playing)
+- Saving animations
