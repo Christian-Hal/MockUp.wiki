@@ -7,8 +7,9 @@
 ***
 ## High-Priority Features
 - Fully working layer system.
-- Brush sizes
-- Canvas panning + zoom tools
-- Image loading
-- Animation framework (creating + playing)
-- Saving animations
+- Brush engine.
+- Canvas panning, rotation, and zoom tools.
+- Image loading.
+- Animation framework (creating + playing).
+- Saving animations.
+- Multiple tabs of drawing and animations open at once.
