@@ -1,6 +1,22 @@
+# `App`
+`App.cpp` initializes all major components of the program and runs the main loop.
+## Primary Functions:
+init
+run
+
 ***
-## General Information:
-Our application contains multiple files but three define the main program loop.
-1. `App.cpp` - initializes and stores all major components.
-2. `Renderer.cpp` - handles the rendering of the loaded file.
-3. `UI.cpp` - handles the rendering and implementation of the graphical user interface (GUI).
+
+# `Renderer`
+`Renderer.cpp` handle's the OpenGL rendering, specifically the background and active Canvas.
+## Primary Functions:
+begin frame
+create canvas quad
+upload texture
+
+***
+
+# `UI`
+`UI.cpp` handles the rendering and implementation of the graphical user interface (GUI).
+## Primary Functions:
+draw
+getColor
