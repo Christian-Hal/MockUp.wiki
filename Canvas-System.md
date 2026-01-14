@@ -1,3 +1,4 @@
+***
 # `Canvas`
 `Canvas.cpp` is what defines the Canvas class. This stores a file's pixel and layer data in a way that can interacted with by the rest of the system.
 ## Primary Functions:
