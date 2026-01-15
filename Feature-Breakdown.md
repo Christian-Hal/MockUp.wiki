@@ -6,6 +6,7 @@
 - A functioning layer system.
 ***
 ## High-Priority Features
+- Layer reordering and hiding. 
 - Brush engine.
 - Canvas panning, rotation, and zoom tools.
 - Image loading.
