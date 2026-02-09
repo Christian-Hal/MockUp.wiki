@@ -9,6 +9,7 @@
 * frameData.dat: This saves all of the frame data and is put into a vector when a certain canvas is loaded
 
 ## Primary Functions
+NOTE: All functions aside from `FrameRenderer()` are static. Only reference them as static. 
 ### `FrameRenderer()`
 This is the init function and defines the variables `curFrame`, `numFrames`, `curCanvas`, and `numCanvas`. This function is called one time when the program is started.
 values: 
@@ -18,7 +19,9 @@ values:
 * curFrame = -1
 
 ### `newCanvas(Canvas* oldCanvas, Canvas* newCanvas)`
-
+This function is called in the `CanvasManager` class when a new canvas is being created
+This function starts by saving the frame and canvas data of the old canvas
+This adds one to `numCanvas` and sets the current canvas to the newly created canvas. It then saves all of the current data 
 ### `updateCanvas(Canvas* oldCanvas, Canvas* newCanvas)`
 
 ### `createFrame(Canvas& canvas)`
