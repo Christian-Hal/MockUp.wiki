@@ -4,12 +4,13 @@
 - Can create new files.
 - Can save drawn images to your local system (as a png).
 - A functioning layer system.
+- Basic brush engine.
+- Canvas panning, rotation, and zoom tools.
+- Multiple tabs of drawing and animations open at once.
+- Animation framework (creating + playing).
 ***
 ## High-Priority Features
 - Layer reordering and hiding. 
-- Brush engine.
-- Canvas panning, rotation, and zoom tools.
+- More brush imports.
 - Image loading.
-- Animation framework (creating + playing).
 - Saving animations.
-- Multiple tabs of drawing and animations open at once.
