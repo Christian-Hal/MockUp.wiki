@@ -45,6 +45,8 @@ This function takes in a single parameter, an std::string `path` that points to 
 > For .png and .jpg it simply loads the image in as the brush tip and uses the default BrushTool settings. For .gbr and .kpp it reads in the files binary to extract the specific brush settings and uses the default BrushTool settings for anything it cannot grab from the file.
 ### `deleteBrush(int index)`
 This function takes in a single parameter, an int value `index`. The function then erases the brush located at the given index in the loaded_Brushes vector and deletes the corresponding file from the `assets/brushes` folder using the path found at the given index in the loaded_Brush_Paths vector.
+### `generateBrushDab(int brushSize)`
+This function takes in a single parameter, an int value `brushSize`. The function generates the image that is stamped onto the active canvas when drawing by taking the active brush's tip and scaling it to the given brushSize.
 
 ### `getActiveBrush()`
 Returns a reference to the active BrushTool object.
