@@ -38,11 +38,12 @@ The BrushTool constructor that takes in no parameters and initializes a 'blank' 
 ## Primary Functions:
 ### `init()`
 This function initializes the BrushManager by loading in all of the pre-saved default brushes and storing them in the system. It then sets the active brush and alerts the system of the change. 
-### `loadBrushTipFromPNG(const std::string& path, BrushTool& outBrush)`
-This function takes in two parameters, a std::string `path` and a BrushTool object reference `outBrush`. It then uses the `stbi` library to load the image at the given path and use it to set the `tipWidth`, `tipHeight`, and `tipAlpha` values of the given BrushTool.
-### `loadBrushFromGBR(const std::string& path, BrushTool& outBrush)`
-This function takes in two parameters, a std::string `path` and a BrushTool object reference `outBrush`. It then uses the `fstream` file reader class to read in the binary values stored in the `.gbr` file at the given path and stores that information into the given BrushTool. 
+### `importBrush(const std::string& path)`
+This function takes in a single parameter, an std::string `path` that points to the brush file. The function then adds the file path into the loaded_Brush_Paths vector and passed into the `loadbrush()` function
+### `loadBrush(const std::string& path)`
+This function takes in a single parameter, an std::string `path` that points to the brush file. The function then grabs the file and loads it in based on the file type (MockUp currently supports .gbr, .png, .jpg, and .kpp brush types). The loaded brush is then added the the loaded_Brushes vector.
+> For .png and .jpg it simply loads the image in as the brush tip and uses the default BrushTool settings.
+> For .gbr and .kpp it reads in the files binary to extract the specific brush settings and uses the default BrushTool settings for anything it cannot grab from the file.
 
-`The layout of a .gbr file can be found at this site > (https://developer.gimp.org/core/standards/gbr/#header)`
 ### `getActiveBrush()`
 Returns a reference to the active BrushTool object.
