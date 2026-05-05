@@ -1,5 +1,5 @@
 # MockUp - A Lightweight and Open Source Drawing and Animation software
-Welcome to the Wiki, click a tab to view its contents.
+Welcome to the Wiki, here you can find some basic information about the app. For more detailed information, you can click on a tab to view information on the given component.
 
 ***
 
