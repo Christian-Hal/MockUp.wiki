@@ -12,10 +12,10 @@ MockUp is an open-source drawing and animation software. Lightweight with an emp
 MockUp's feature list can be broken down into four main categories:
 | **Illustration** | **Animation** | **User Specific** | **Canvas Specific** |
 |:---:|:---:|:---:|---|
-| Drawing with various colors, brushes, and brush sizes. | Creation, deletion, and manegement of animation **frames**. | Settings menu where user can change various app defaults. | Creation of multiple canvas to draw on. |
-| Creation, deletion, and manegment of draw **layers**. | Use of an animation layout template. | Customizable keybinds that allow quick actions by the user. | Selection of various preset sizes and custom sizes. |
-| User can import their own custom brushes for use in the app. | Animation playback (& adjustable playback speed). | Choice of default UI and a customizable, modular UI setup. | Changable paper color. |
-| Undo/Redo functionality for drawing | Togglable onion skins (& adjustable onion skin count). |  | Choice of creating an Illustration or Animation canvas.  |
+| Drawing with various colors, brushes, and brush sizes. | Creation, deletion, and management of animation **frames**. | Settings menu where user can change various app defaults. | Creation of multiple canvas to draw on. |
+| Creation, deletion, and management of canvas **layers**. | Use of an animation layout template. | Customizable keybinds that allow quick actions by the user. | Selection of various preset sizes and custom sizes. |
+| User can import their own custom brushes for use in the app. | Animation playback (& adjustable playback speed). | Choice of default UI and a customizable, modular UI setup. | Changeable paper color. |
+| Undo/Redo functionality for drawing | Toggleable onion skins (& adjustable onion skin count). |  | Choice of creating an Illustration or Animation canvas.  |
 |  |  |  |  |
 
 ## What C++ libraries does MockUp use?:
