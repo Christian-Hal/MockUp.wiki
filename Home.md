@@ -1,9 +1,9 @@
-# Open Source Drawing and Animation software
+# MockUp - A Lightweight and Open Source Drawing and Animation software
 Welcome to the Wiki, click a tab to view its contents.
 
 ***
 
-## Libraries used in the project:
+## What is MockUp?:
 
 **`GLM (OpenGL Mathematics)`** - A header-only C++ math library used for matrix calculations and transformations, designed to match with OpenGL conventions.
 
