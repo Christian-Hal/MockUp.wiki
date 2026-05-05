@@ -39,11 +39,12 @@ The BrushTool constructor that takes in no parameters and initializes a 'blank' 
 ### `init()`
 This function initializes the BrushManager by loading in all of the pre-saved default brushes and storing them in the system. It then sets the active brush and alerts the system of the change. 
 ### `importBrush(const std::string& path)`
-This function takes in a single parameter, an std::string `path` that points to the brush file. The function then adds the file path into the loaded_Brush_Paths vector and passed into the `loadbrush()` function
+This function takes in a single parameter, an std::string `path` that points to the brush file. The function first adds the file path into the loaded_Brush_Paths vector, then copies the file over to the projects `assets/brushes` folder, and passes the path into the `loadbrush()` function.
 ### `loadBrush(const std::string& path)`
 This function takes in a single parameter, an std::string `path` that points to the brush file. The function then grabs the file and loads it in based on the file type (MockUp currently supports .gbr, .png, .jpg, and .kpp brush types). The loaded brush is then added the the loaded_Brushes vector.
-> For .png and .jpg it simply loads the image in as the brush tip and uses the default BrushTool settings.
-> For .gbr and .kpp it reads in the files binary to extract the specific brush settings and uses the default BrushTool settings for anything it cannot grab from the file.
+> For .png and .jpg it simply loads the image in as the brush tip and uses the default BrushTool settings. For .gbr and .kpp it reads in the files binary to extract the specific brush settings and uses the default BrushTool settings for anything it cannot grab from the file.
+### `deleteBrush(int index)`
+This function takes in a single parameter, an int value `index`. The function then erases the brush located at the given index in the loaded_Brushes vector and deletes the corresponding file from the `assets/brushes` folder using the path found at the given index in the loaded_Brush_Paths vector.
 
 ### `getActiveBrush()`
 Returns a reference to the active BrushTool object.
