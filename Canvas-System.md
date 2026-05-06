@@ -27,7 +27,7 @@ Returns a reference to the active Canvas object.
 Returns the boolean `True` if the `CanvasManager` has a canvas loaded and returns `False` otherwise. 
 ***
 # `Canvas Manipulation`
-`CanvasManipulation.cpp` is what handles the rotating, panning, zoom of Canvas objects.
+`CanvasManipulation.cpp` handles the rotating, panning, zoom of Canvas objects.
 ## Primary Functions:
 ### `panning(Canvas& canvas, double deltaX, double deltaY)`
 This functions takes in 3 parameters, a Canvas, the change of the mousse's x coordinates, and the change of the mousse's y coordinates. It then updates the offset of the given Canvas based on x and y deltas.
