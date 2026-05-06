@@ -25,3 +25,15 @@ This function takes in two int parameters `width` and `height`. It then creates 
 Returns a reference to the active Canvas object.
 ### `hasActive()`
 Returns the boolean `True` if the `CanvasManager` has a canvas loaded and returns `False` otherwise. 
+***
+# `Canvas Manipulation`
+`CanvasManipulation.cpp` is what handles the rotating, panning, zoom of Canvas objects.
+## Primary Functions:
+### `panning(Canvas& canvas, double deltaX, double deltaY)`
+This functions takes in 3 parameters, a Canvas, the change of the mousse's x coordinates, and the change of the mousse's y coordinates. It then updates the offset of the given Canvas based on x and y deltas.
+### `rotating(Canvas& canvas, double xpos, double ypos)`
+This functions takes in 3 parameters, a Canvas, the mousse's x coordinates, and the mousse's y coordinates. It then updates the rotation of the Canvas based on the x and y coordinates given.
+### `zooming(Canvas& canvas, double yoffset, float zoomSpeed, double xpos, double ypos, GLFWwindow* window)`
+This function takes in 6 parameters, a Canvas, the yoffset, the zoomspeed, the x coordinate of the mouse, the y coordinate of the mouse, and the current window the program is running in. It then uses the zoomSpeed and the yoffset to calculate the new zoom of the Canvas. It finishes by adjusting the view to be based on the mouse x and y coordinates instead of the center of the screen.
+### `centerCamera(Canvas& canvas)`
+This function takes in a single parameter of a Canvas to reset the zoom, rotation, and offset of the Canvas to default.
