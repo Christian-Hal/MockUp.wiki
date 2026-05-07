@@ -15,7 +15,7 @@ The user interface for MockUp was contained only to two files: UI.cpp and UI.h.
 # `UI.h`
 `UI.h` contains the user defined types and method headers required for rendering the UI and handling its state.
 * UIMode              -> Whether the standard panel UI is shown or the modular UI.
-* UIElement           -> Defines all of the individual UI elements which are toggled in modular UI
+* UIElement           -> Defines all of the individual UI elements which are toggled in the modular UI
 
 ***
 
@@ -23,5 +23,7 @@ The user interface for MockUp was contained only to two files: UI.cpp and UI.h.
 `UI.cpp` contains the actual implementation logic behind rendering the UI and its state.
 ## Primary Methods:
 ### `LoadTextureFromMemory`
-This is a helper function to handle loading an image into an OpenGL texture from a location in memory. 
+This is a helper function to handle loading an image into an OpenGL texture from a location in memory. Uses STBI to load from the file, creates an OpenGL texture and binds it to loaded image data from the files, sets up the filtering, then uploads all of the pixels into the texture.
+### `LoadTextureFromFile`
+Function focused on opening and reading a file before passing it to LoadTextureFromMemory.
 
