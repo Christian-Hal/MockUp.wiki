@@ -36,7 +36,7 @@ This function takes in a single parameter: a vec2 `point`, which is then aded to
 This function is called every frame by the `DrawEngine` while drawing; it iterates through the current stroke path, smooths each one before popping it from the current stroke path into the event path. The function then returns the just smoothed event path.
 
 ### `smoothPoint(glm::vec2 point)`
-This function takes in a single parameter: a vec2 `point`, which is then smoothed using an exponential moving average filter. When a new stroke is started, the first point passed in is not smoothed and smoothing starts on the next point passed in.
+This function takes in a single parameter: a vec2 `point`, which is then smoothed using an exponential moving average filter. When a new stroke is started, the first stroke point is not smoothed and is treated as the base point.
 
 ### `endStroke()`
-Quickly processes any remaining stroke points and then resets the stroke and event path vectors.
+Processes any remaining stroke points and then resets the stroke and event path vectors.
