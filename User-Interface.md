@@ -10,3 +10,12 @@ The user interface of MockUp consists of a standardized digital illustration and
 
 The user interface for MockUp was contained only to two files: UI.cpp and UI.h.
 
+# `UI.h`
+`UI.h` contains the user defined types and method headers required for rendering the UI and handling its state.
+* UIMode              -> Whether the standard panel UI is shown or the modular UI.
+* UIElement           -> Defines all of the individual UI elements which are toggled in modular UI
+
+# `UI.cpp` 
+`UI.cpp` contains the actual implementation logic behind rendering the UI and its state.
+
+
