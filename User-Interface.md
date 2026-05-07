@@ -10,8 +10,3 @@ The user interface of MockUp consists of a standardized digital illustration and
 
 The user interface for MockUp was contained only to two files: UI.cpp and UI.h.
 
-## Implementation
-
-# `UI.h`- Contains a user defined types and all method declarations for all UI rendering.
-
-# `UI.cpp` 
